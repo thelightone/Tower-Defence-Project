@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f97c6f0f5d040f446aca21b076a90f6e, type: 3}
+  m_Name: StrongTower2
+  m_EditorClassIdentifier: Assembly-CSharp::TowerData
+  name: Dwarven Artillery
+  range: 4.5
+  shootInterval: 3
+  projectileSpeed: 3
+  projectileDuration: 2
+  projectileSize: 2
+  damage: 30
+  cost: 0
+  sprite: {fileID: 21300000, guid: 96db2136791d6f744b5fef4dffe95c15, type: 3}
+  prefab: {fileID: 3753498271840811586, guid: 5bc57bb5c3e4a3045808482078b9893c, type: 3}
+  projectileType: 3
+  buildingPrefab: {fileID: 1477780265373250, guid: 7912fb68ca882eb4d9c1303a67f26bf3, type: 3}
+  buildTime: 2
+  explosionRadius: 1
+  explosionEffectPrefab: {fileID: 2595442942654394604, guid: e66646dfbe18b9645a84d1dc99ee68b3, type: 3}
+  shootHeight: 2
+  level: 2
+  nextLevelData: {fileID: 11400000, guid: 8dfbbc1793fad594c9c293c8ffc88a04, type: 2}
+  shootClip: {fileID: 8300000, guid: 4a1c13e79db159d409ec88dcade9b3ce, type: 3}

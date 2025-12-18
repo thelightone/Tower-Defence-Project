@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d419011afe868e24b88064ec93e5cf5d, type: 3}
+  m_Name: Wave8
+  m_EditorClassIdentifier: Assembly-CSharp::WaveData
+  subWaves:
+  - {fileID: 11400000, guid: 09e70ec56c3c5d34695211731b60356c, type: 2}
+  - {fileID: 11400000, guid: 570575c4be55cf94fbae4e640a21bb1b, type: 2}
+  - {fileID: 11400000, guid: 54e83eb489d4fbf4f867acc25772d219, type: 2}
+  - {fileID: 11400000, guid: f0750264fa5659d42a6f4380ba092aa0, type: 2}
+  - {fileID: 11400000, guid: 4d99f20f01746fa47b8135716f4a752b, type: 2}
+  additionalSubWaves:
+  - {fileID: 11400000, guid: 09e70ec56c3c5d34695211731b60356c, type: 2}
+  - {fileID: 11400000, guid: 570575c4be55cf94fbae4e640a21bb1b, type: 2}
+  - {fileID: 11400000, guid: 54e83eb489d4fbf4f867acc25772d219, type: 2}
+  - {fileID: 11400000, guid: f0750264fa5659d42a6f4380ba092aa0, type: 2}
+  - {fileID: 11400000, guid: 4d99f20f01746fa47b8135716f4a752b, type: 2}

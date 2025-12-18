@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f97c6f0f5d040f446aca21b076a90f6e, type: 3}
+  m_Name: Tower2
+  m_EditorClassIdentifier: Assembly-CSharp::TowerData
+  name: Adept Tower
+  range: 4.5
+  shootInterval: 1.5
+  projectileSpeed: 10
+  projectileDuration: 2
+  projectileSize: 1
+  damage: 33
+  cost: 0
+  sprite: {fileID: 21300000, guid: 1f6b0097ca9195a40b12974778e050d1, type: 3}
+  prefab: {fileID: 3339261636320285141, guid: 9c4b5c001855d434c9403f38c6d23a38, type: 3}
+  projectileType: 2
+  buildingPrefab: {fileID: 1457417332676476, guid: cfe256ce08e24b4418750558495238ee, type: 3}
+  buildTime: 2
+  explosionRadius: 5
+  explosionEffectPrefab: {fileID: 4337600252056720868, guid: 3a0fd84b3c9d4fd4fa15ffd9c4a54dc3, type: 3}
+  shootHeight: 2
+  level: 2
+  nextLevelData: {fileID: 11400000, guid: 9578da9731fd7b54cb3534c0dc642c4a, type: 2}
+  shootClip: {fileID: 8300000, guid: 2763cfc6466a9b7408c35428156d0602, type: 3}

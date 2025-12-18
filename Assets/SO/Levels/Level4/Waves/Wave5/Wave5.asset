@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d419011afe868e24b88064ec93e5cf5d, type: 3}
+  m_Name: Wave5
+  m_EditorClassIdentifier: Assembly-CSharp::WaveData
+  subWaves:
+  - {fileID: 11400000, guid: e1067e88fb53b874a84015e6b31ba5b1, type: 2}
+  additionalSubWaves:
+  - {fileID: 11400000, guid: c7d626eb75d6dc74fac65bdd080b0a44, type: 2}
+  - {fileID: 11400000, guid: e72ffd0dffe937f43ac1138d8c40cd1e, type: 2}
+  - {fileID: 11400000, guid: 25a54b6a256d77d469c49fa8dd30441a, type: 2}

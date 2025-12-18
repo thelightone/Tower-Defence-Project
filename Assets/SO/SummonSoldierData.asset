@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f05c48dca12a651409a436c602dd8871, type: 3}
+  m_Name: SummonSoldierData
+  m_EditorClassIdentifier: Assembly-CSharp::SoldierData
+  damage: 2
+  attackInterval: 1
+  attackRange: 1
+  detectionRange: 2
+  moveSpeed: 3
+  health: 30
+  armor: 0
+  prefab: {fileID: 3611682999273991849, guid: 3d9ce41a542364c47869bd248cbf375b, type: 3}
+  attackClip: {fileID: 0}
+  deathClip: {fileID: 8300000, guid: 0e20b4530ab092e4088c3e98b257ee98, type: 3}

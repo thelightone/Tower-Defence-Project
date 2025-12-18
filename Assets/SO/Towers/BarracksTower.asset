@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f97c6f0f5d040f446aca21b076a90f6e, type: 3}
+  m_Name: BarracksTower
+  m_EditorClassIdentifier: Assembly-CSharp::TowerData
+  name: Militia Barracks
+  range: 4
+  shootInterval: 0.8
+  projectileSpeed: 10
+  projectileDuration: 2
+  projectileSize: 0.5
+  damage: 2
+  cost: 70
+  sprite: {fileID: 21300000, guid: d2f5e7668f285b346b7580ac49306d03, type: 3}
+  prefab: {fileID: 92793213275156680, guid: bc7b00f38f9fb16449d09ed9267aecb8, type: 3}
+  projectileType: 0
+  buildingPrefab: {fileID: 1130968251454298, guid: 76a4323381438a945a817682ba16f2fb, type: 3}
+  buildTime: 2
+  explosionRadius: 5
+  explosionEffectPrefab: {fileID: 1541003184551344023, guid: dff30dc2bfb1ddb4ea1aa35d848a697c, type: 3}
+  shootHeight: 1
+  level: 1
+  nextLevelData: {fileID: 11400000, guid: f584938b6b9f0c64eb1cd0b108b1858d, type: 2}
+  shootClip: {fileID: 8300000, guid: 765538d6fd91b104d86191803e1730c1, type: 3}
