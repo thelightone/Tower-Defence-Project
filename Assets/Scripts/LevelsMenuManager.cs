@@ -4,12 +4,20 @@ using TMPro;
 using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using UnityEngine.UI;
 
 public class LevelsMenuManager : MonoBehaviour
 {
     [SerializeField] private List<Transform> levels = new List<Transform> ();
     [SerializeField] private GameObject _startPanel;
     [SerializeField] private TMP_Text _levelText;
+    [SerializeField] private TMP_Text _nameText;
+    [SerializeField] private TMP_Text _descrText;
+    [SerializeField] private Image _image;
+
+    [SerializeField] private string[] _names;
+    [SerializeField] private string[] _descrs;
+    [SerializeField] private Sprite[] _images;
 
     [SerializeField] private TMP_Text _starsText;
 
@@ -18,6 +26,10 @@ public class LevelsMenuManager : MonoBehaviour
         PlayerPrefs.SetInt("CurLevel", id);
         _startPanel.SetActive(true);
         _levelText.text = "LEVEL " + (id+1);
+
+        _nameText.text = _names[id];
+        _descrText.text = _descrs[id];
+        _image.sprite = _images[id];
 
     }
 

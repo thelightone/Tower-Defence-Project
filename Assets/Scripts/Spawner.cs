@@ -189,7 +189,7 @@ public class Spawner : MonoBehaviour
 
         if (_level ==0)
         {
-            TutorManager.Instance.ShowScreen(0);
+            TutorManager.Instance.ShowToon();
         }
         else if (_level == 1)
         {
@@ -698,11 +698,11 @@ public class Spawner : MonoBehaviour
             return;
         }
         
-        // Проверяем, является ли следующая волна последней
-        bool isNextWaveLast = _waveCounter + 1 >= LevelManager.Instance.currentLevel.waveToWin;
+        // Проверяем, является ли текущая волна последней
+        bool isCurrentWaveLast = _waveCounter + 1 >= LevelManager.Instance.currentLevel.waveToWin;
         
-        // Если следующая волна последняя, не показываем индикатор
-        if (isNextWaveLast)
+        // Если текущая волна последняя, не показываем индикатор
+        if (isCurrentWaveLast)
         {
             return;
         }
